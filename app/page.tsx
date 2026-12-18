@@ -17,6 +17,8 @@ import { Engine } from '@/components/engine';
 import { Motion } from '@/components/motion';
 import { Protocols } from '@/components/protocols';
 import { CodeExample } from '@/components/code-example';
+import { Markdown } from '@/components/markdown';
+import { ethereumCode, bitcoinCode, cliCode } from '@/lib/examples';
 import { CopyButton } from '@/components/copy-button';
 import { site, siteUrl } from '@/lib/site';
 export const metadata = { alternates: { canonical: siteUrl()?.href } };
@@ -281,7 +283,21 @@ export default function Home() {
               </p>
             </div>
             <div className="example-layout">
-              <CodeExample />
+              <CodeExample
+                panels={{
+                  Ethereum: (
+                    <Markdown
+                      content={'```typescript\n' + ethereumCode + '\n```'}
+                    />
+                  ),
+                  Bitcoin: (
+                    <Markdown
+                      content={'```typescript\n' + bitcoinCode + '\n```'}
+                    />
+                  ),
+                  CLI: <Markdown content={'```sh\n' + cliCode + '\n```'} />,
+                }}
+              />
               <aside className="package-info">
                 <h3>Package details</h3>
                 <dl>

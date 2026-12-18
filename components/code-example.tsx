@@ -2,9 +2,12 @@
 import { useState } from 'react';
 import { CopyButton } from './copy-button';
 import { ethereumCode, bitcoinCode, cliCode } from '@/lib/examples';
-import { Markdown } from './markdown';
 const examples = { Ethereum: ethereumCode, Bitcoin: bitcoinCode, CLI: cliCode };
-export function CodeExample() {
+export function CodeExample({
+  panels,
+}: {
+  panels: Record<keyof typeof examples, React.ReactNode>;
+}) {
   const [active, setActive] = useState<keyof typeof examples>('Ethereum');
   return (
     <div className="code-example">
@@ -41,15 +44,7 @@ export function CodeExample() {
         <CopyButton text={examples[active]} label="Copy example" />
       </div>
       <div role="tabpanel" id="example-panel" aria-labelledby={`tab-${active}`}>
-        <Markdown
-          content={
-            '```' +
-            (active === 'CLI' ? 'sh' : 'typescript') +
-            '\n' +
-            examples[active] +
-            '\n```'
-          }
-        />
+        {panels[active]}
       </div>
     </div>
   );
