@@ -1,0 +1,44 @@
+{
+  "name": "txwardkit-website",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "typecheck": "tsc --noEmit",
+    "lint": "eslint .",
+    "format": "prettier --write .",
+    "format:check": "prettier --check .",
+    "test": "node --test tests/sdk.test.mjs",
+    "test:e2e": "playwright test"
+  },
+  "dependencies": {
+    "@fontsource/ubuntu": "^5.2.0",
+    "@fontsource/ubuntu-mono": "^5.2.0",
+    "@gsap/react": "2.1.2",
+    "gsap": "3.14.2",
+    "lucide-react": "^0.577.0",
+    "next": "16.5.3",
+    "react": "19.2.4",
+    "react-dom": "19.2.4",
+    "react-markdown": "^10.1.0",
+    "rehype-highlight": "^7.0.2",
+    "remark-gfm": "^4.0.1",
+    "txwardkit": "0.1.0"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.58.0",
+    "@tailwindcss/postcss": "^4.2.0",
+    "@types/node": "^24.0.0",
+    "@types/react": "^19.2.0",
+    "@types/react-dom": "^19.2.0",
+    "eslint": "^9.39.0",
+    "eslint-config-next": "16.5.3",
+    "prettier": "^3.7.0",
+    "sharp": "^0.35.6",
+    "tailwindcss": "^4.2.0",
+    "typescript": "^5.9.3"
+  },
+  "type": "module"
+}

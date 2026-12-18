@@ -1,0 +1,16 @@
+node_modules/
+.next/
+out/
+.npm-cache/
+.sdk-source/
+.browser-cache/
+test-results/
+playwright-report/
+reference/
+source-material/
+BUILD_PROMPT.md
+START_HERE.md
+.env*
+!.env.example
+*.tsbuildinfo
+.local-tools/
