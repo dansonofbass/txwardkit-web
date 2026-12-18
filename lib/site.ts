@@ -2,7 +2,7 @@ export const site = {
   name: 'TxWardKit',
   version: '0.1.0',
   sdk: 'https://github.com/TxWardKit/txwardkit',
-  repo: 'https://github.com/TxWardKit/website',
+  repo: 'https://github.com/dansonofbass/txwardkit-web',
   npm: 'https://www.npmjs.com/package/txwardkit',
   revision: 'd3368d362180a454d310b938788d2fee9ca1cf54',
   description:

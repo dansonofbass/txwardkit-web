@@ -4,7 +4,7 @@ Keep changes focused, reproducible and aligned with the static inspection bounda
 
 ## Website
 
-The website source is [TxWardKit/website](https://github.com/TxWardKit/website). Use Node 24, run npm ci, then npm run dev. Before submitting, run lint, typecheck, test and build. Documentation lives in content/ and its navigation in lib/docs.ts.
+The website source is [dansonofbass/txwardkit-web](https://github.com/dansonofbass/txwardkit-web). Use Node 24, run npm ci, then npm run dev. Before submitting, run lint, typecheck, test and build. Documentation lives in content/ and its navigation in lib/docs.ts.
 
 ## SDK
 
