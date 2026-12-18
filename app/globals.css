@@ -1,4 +1,26 @@
 @import 'tailwindcss';
+.preview-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 18px;
+}
+.preview-actions button {
+  border: 1px solid #3b604a;
+  color: #b9e8cb;
+  padding: 6px 9px;
+  font-family: var(--mono);
+  font-size: 10px;
+  border-radius: 2px;
+}
+.preview-actions button:hover {
+  background: #122a1b;
+  color: var(--green);
+}
+.preview-code pre {
+  overflow: auto;
+  min-height: 210px;
+}
 .terminal-command,
 .terminal-output {
   display: block;

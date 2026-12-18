@@ -17,6 +17,7 @@ import { Engine } from '@/components/engine';
 import { Motion } from '@/components/motion';
 import { Protocols } from '@/components/protocols';
 import { CodeExample } from '@/components/code-example';
+import { PlaygroundPreview } from '@/components/playground-preview';
 import { Markdown } from '@/components/markdown';
 import { ethereumCode, bitcoinCode, cliCode } from '@/lib/examples';
 import { CopyButton } from '@/components/copy-button';
@@ -465,17 +466,7 @@ export default function Home() {
                 Open the playground <ArrowRight size={17} />
               </Link>
             </div>
-            <div className="preview-code" aria-hidden="true">
-              <span className="mono muted">INSPECTION REPORT / JSON</span>
-              <pre>
-                {
-                  '{\n  "chain": "ethereum",\n  "decision": "passed",\n  "fee": {\n    "status": "known",\n    "value": "210000",\n    "unit": "wei"\n  }\n}'
-                }
-              </pre>
-              <span className="online-dot small">
-                Real SDK. Local execution.
-              </span>
-            </div>
+            <PlaygroundPreview />
           </section>
 
           <section className="section environments" data-reveal>
